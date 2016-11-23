@@ -4,4 +4,4 @@ The configuration is split into 2 files: `config.yaml`, `accounts.yaml`.
 
 - [[Config (General configs)|Config]]
 - [[Cell Generation (Locations)|Cell Generation]]
-- [[Accounts]]
+- [[Accounts|Accounts]]
